@@ -75,9 +75,9 @@ Dynamic:
 * **pitchStart**
 * **pitchChange**
 * **pitchEnd**
-* **boxZoomStart**
-* **boxZoomEnd**
-* **boxZoomCancel**
+* **boxZoomStart**: [`MapBoxZoomEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapboxzoomevent)
+* **boxZoomEnd**: [`MapBoxZoomEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapboxzoomevent)
+* **boxZoomCancel**: [`MapBoxZoomEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapboxzoomevent)
 * **webGlContextLost**: `void`
 * **webGlContextRestored**: `void`
 * **load**
