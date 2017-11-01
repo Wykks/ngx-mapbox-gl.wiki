@@ -1,20 +1,44 @@
-## mgl-map [https://www.mapbox.com/mapbox-gl-js/api#map](Mapbox GL API)
+Note: Most of Input/Ouput are direct mapping to mapbox-gl objects, refer to the mapbox-gl api for more infos.
+
+## mgl-map [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api#map)
 ### Inputs
 Init only:
-* [https://www.mapbox.com/mapbox-gl-js/api/#accesstoken](accessToken): Optionnal 
-* customMapboxApiUrl: Optionnal. Change url of `mapbox://` (set config.API_URL)
-* hash: boolean
-* refreshExpiredTiles: boolean
-* failIfMajorPerformanceCaveat: boolean
-* classes: string[]
-* bearingSnap: number
-* interactive: boolean
-* pitchWithRotate: boolean
-* attributionControl: boolean
-* logoPosition: 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
-* maxTileCacheSize: number
-* localIdeographFontFamily: string
-* preserveDrawingBuffer: boolean
-* renderWorldCopies: boolean
-* trackResize: boolean
-* transformRequest: Function
+* **hash**: `boolean`
+* **refreshExpiredTiles**: `boolean`
+* **failIfMajorPerformanceCaveat**: `boolean`
+* **classes**: `string[]`
+* **bearingSnap**: `number`
+* **interactive**: `boolean`
+* **pitchWithRotate**: `boolean`
+* **attributionControl**: `boolean`
+* **logoPosition**: `'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'`
+* **maxTileCacheSize**: `number`
+* **localIdeographFontFamily**: `string`
+* **preserveDrawingBuffer**: `boolean`
+* **renderWorldCopies**: `boolean`
+* **trackResize**: `boolean`
+* **transformRequest**: `Function`
+* [ngx] **accessToken**: `string` https://www.mapbox.com/mapbox-gl-js/api/#accesstoken
+* [ngx] **customMapboxApiUrl**: `string` Change url of `mapbox://` (set config.API_URL)
+
+Dynamic:
+* **minZoom**: `number`
+* **maxZoom**: `number`
+* **scrollZoom**: `boolean`
+* **dragRotate**: `boolean`
+* **touchZoomRotate**: `boolean`
+* **doubleClickZoom**: `boolean`
+* **keyboard**: `boolean`
+* **dragPan**: `boolean`
+* **boxZoom**: `boolean`
+* **style**: `Style | string`
+* **center**: `LngLatLike`
+* **zoom**: `number`
+* **maxBounds**: [`LngLatBoundsLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatboundslike)
+* **bearing**: `number`
+* **pitch**: `number`
+* [ngx] **movingMethod**: `'jumpTo' | 'easeTo' | 'flyTo'` _(Default: `'flyTo'`)_ Define the method used when changing the center or zoom position.
+* [ngx] **fitBounds**: [`LngLatBoundsLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatboundslike) If set, the map will center on the given coordinates
+* [ngx] **fitBoundsOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#fitbounds
+* [ngx] **flyToOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#flyto
+* [ngx] **centerWithPanTo**: `boolean` If set to true, then [panTo](https://www.mapbox.com/mapbox-gl-js/api/#map#panto) is used instead of the specified method in **movingMethod** (if only **center** is changed, see live-update-feature example)
