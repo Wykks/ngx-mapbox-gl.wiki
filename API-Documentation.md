@@ -1,6 +1,30 @@
 Note: Most of Input/Ouput are direct mapping to mapbox-gl objects, refer to the mapbox-gl api for more infos.
 
 ## mgl-map [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api#map)
+### Example
+```typescript
+...
+@Component({
+  template: `
+  <mgl-map
+    #map
+    [style]="'mapbox://styles/mapbox/streets-v9'"
+    [zoom]="9"
+    [center]="[-74.50, 40]"
+  ></mgl-map>
+  `,
+...
+})
+export class DisplayMapComponent implements AfterViewInit {
+  @ViewChild('map') map: MapComponent;
+...
+  ngAfterViewInit() {
+    this.map.load.first().subscribe(() => {
+      console.log(this.map.mapInstance); // Mapbox GL original Map object
+    });
+  }
+}
+```
 ### Inputs
 Init only:
 * **hash**: `boolean`
