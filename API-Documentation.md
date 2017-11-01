@@ -42,3 +42,50 @@ Dynamic:
 * [ngx] **fitBoundsOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#fitbounds
 * [ngx] **flyToOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#flyto
 * [ngx] **centerWithPanTo**: `boolean` If set to true, then [panTo](https://www.mapbox.com/mapbox-gl-js/api/#map#panto) is used instead of the specified method in **movingMethod** (if only **center** is changed, see live-update-feature example)
+
+### Outputs
+* **resize**
+* **remove**
+* **mouseDown**
+* **mouseUp**
+* **mouseMove**
+* **click**
+* **dblClick**
+* **mouseEnter**
+* **mouseLeave**
+* **mouseOver**
+* **mouseOut**
+* **contextMenu**
+* **touchStart**
+* **touchEnd**
+* **touchMove**
+* **touchCancel**
+* **moveStart**
+* **move**
+* **moveEnd**
+* **dragStart**
+* **drag**
+* **dragEnd**
+* **zoomStart**
+* **zoomChange**
+* **zoomEnd**
+* **rotateStart**
+* **rotate**
+* **rotateEnd**
+* **pitchStart**
+* **pitchChange**
+* **pitchEnd**
+* **boxZoomStart**
+* **boxZoomEnd**
+* **boxZoomCancel**
+* **webGlContextLost**
+* **webGlContextRestored**
+* **load**
+* **render**
+* **error**
+* **data**
+* **styleData**
+* **sourceData**
+* **dataLoading**
+* **styleDataLoading**
+* **sourceDataLoading**
