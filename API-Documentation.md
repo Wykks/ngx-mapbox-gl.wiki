@@ -1,4 +1,4 @@
-Note: Most of Input/Ouput are direct mapping to mapbox-gl objects, refer to the mapbox-gl api for more infos.
+Note: Most of Input/Output are direct mapping to mapbox-gl objects, others Input/Output are noted [ngx].
 
 ## mgl-map [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api#map)
 ### Example
@@ -113,3 +113,43 @@ Dynamic:
 * **dataLoading**
 * **styleDataLoading**
 * **sourceDataLoading**
+
+## mgl-layer [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#layers)
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+  <mgl-layer
+    id="state-borders"
+    type="line"
+    source="states"
+    [paint]="{
+      'line-color': '#627BC1',
+      'line-width': 2
+    }"
+  ></mgl-layer>
+</mgl-map>
+```
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+* **source**: `string | `[`Source`](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources)
+* **type**: `'symbol' | 'fill' | 'line' | 'circle' | 'fill-extrusion' | 'raster' | 'background' | 'heatmap'`
+* **metadata**: `any`
+* **sourceLayer**: `string`
+
+Dynamic:
+* **filter**: `any[]`
+* **layout**: [`Layout`](https://www.mapbox.com/mapbox-gl-js/style-spec/#layout-property)
+* **paint**: [`Paint`](https://www.mapbox.com/mapbox-gl-js/style-spec/#paint-property)
+* **minzoom**: `number`
+* **maxzoom**: `number`
+* [ngx] **before**: `string` The ID of an existing layer to insert the new layer before. If this argument is omitted, the layer will be appended to the end of the layers array. https://www.mapbox.com/mapbox-gl-js/api/#map#addlayer
+
+### Outputs
+* **click**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
+* **mouseEnter**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
+* **mouseLeave**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
+* **mouseMove**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
