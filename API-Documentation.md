@@ -1,5 +1,3 @@
-Note: Most of Input/Output are direct mapping to mapbox-gl objects, others Input/Output are noted [ngx].
-
 ## mgl-map [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api#map)
 ### Example
 ```typescript
@@ -153,3 +151,231 @@ Dynamic:
 * **mouseEnter**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
 * **mouseLeave**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
 * **mouseMove**: [`MapMouseEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapmouseevent)
+
+## mgl-geojson-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson)
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+   <mgl-geojson-source
+     id="symbols-source"
+   >
+     <mgl-feature
+       *ngFor="let geometry of geometries"
+       [geometry]="geometry"
+     ></mgl-feature>
+   </mgl-geojson-source>
+   ...
+   <mgl-geojson-source
+     id="earthquakes"
+     [data]="earthquakes"
+     [cluster]="true"
+     [clusterMaxZoom]="14"
+     [clusterRadius]="50"
+   ></mgl-geojson-source>
+</mgl-map>
+```
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* [**data**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-data): `GeoJSON.Feature | GeoJSON.FeatureCollection | string`
+* [**maxzoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-maxzoom): `number`
+* [**buffer**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-buffer): `number`
+* [**tolerance**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-tolerance): `number`
+* [**cluster**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-cluster): `boolean`
+* [**clusterRadius**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-clusterRadius): `number`
+* [**clusterMaxZoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-clusterMaxZoom): `number`
+
+## mgl-canvas-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-canvas)
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* [**coordinates**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-canvas-coordinates): `number[][]`
+* [**canvas**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-canvas-canvas): `string`
+* [**animate**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-canvas-animate): `boolean`
+
+
+## mgl-image-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-image)
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* [**url**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-image-url): `string`
+* [**coordinates**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-image-coordinates): `number[][]`
+
+## mgl-raster-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster)
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* [**url**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster-url): `string`
+* [**tiles**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster-tiles): `string[][]`
+* [**bounds**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster-bounds): `number[]`
+* [**minzoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster-minzoom): `number`
+* [**maxzoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster-maxzoom): `number`
+* [**tileSize**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-raster-tileSize): `number`
+
+## mgl-vector-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-vector)
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* [**url**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-vector-url): `string`
+* [**tiles**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-vector-tiles): `string[][]`
+* [**bounds**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-vector-bounds): `number[]`
+* [**minzoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-vector-minzoom): `number`
+* [**maxzoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-vector-maxzoom): `number`
+
+## mgl-video-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-video)
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* [**urls**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-video-urls): `string[]`
+* [**coordinates**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-video-coordinates): `number[][]`
+
+## mgl-image [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api#map#addimage)
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+   <mgl-image
+     id="image"
+     url="https://..."
+   >
+   ...
+   <mgl-image
+     id="image2"
+     [data]="{
+       width: 64,
+       height: 64,
+       data: imageData
+     }"
+   >
+</mgl-map>
+...
+imageData: Uint8Array;
+```
+### Inputs
+Init only:
+* **id**: `string` _(Required)_
+
+Dynamic:
+* **data**: `HTMLImageElement | ImageData | { width: number, height: number, data: Uint8Array | Uint8ClampedArray }`
+* **options**: `{ pixelRatio: number; sdf: boolean; }`
+* [ngx] **url**: `string` If set, will call [loadImage](https://www.mapbox.com/mapbox-gl-js/api#map#loadimage) and then add the image directly
+
+## mgl-control
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+   <mgl-control>
+     Hello
+   </mgl-control>
+   ...
+   <mgl-control
+     mglNavigation
+   ></mgl-control>
+   ...
+   <mgl-control
+     mglScale
+     unit="imperial"
+     position="top-right"
+   ></mgl-control>
+</mgl-map>
+```
+### Inputs
+Init only:
+ * **position**: `'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'`
+ * [**mglAttribution**](https://www.mapbox.com/mapbox-gl-js/api#attributioncontrol)
+	 * **compact**: `boolean`
+ * [**mglFullscreen**](https://www.mapbox.com/mapbox-gl-js/api/#fullscreencontrol)
+ * [**mglGeolocate**](https://www.mapbox.com/mapbox-gl-js/api/#geolocatecontrol)
+	 * **positionOptions**: [`PositionOptions`](https://developer.mozilla.org/en-US/docs/Web/API/PositionOptions)
+	 * **fitBoundsOptions**: [`FitBoundsOptions`](https://www.mapbox.com/mapbox-gl-js/api/#map#fitbounds)
+	 * **trackUserLocation**: `boolean`
+	 * **showUserLocation**: `boolean`
+ * [**mglNavigation**](https://www.mapbox.com/mapbox-gl-js/api/#navigationcontrol)
+ * [**mglScale**](https://www.mapbox.com/mapbox-gl-js/api/#scalecontrol)
+	 * **maxWidth**: `number`
+	 * **unit**: `'imperial' | 'metric' | 'nautical'`
+
+## mgl-marker [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api/#marker)
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+   <mgl-marker
+     [lngLat]="[-66.324462890625, -16.024695711685304]"
+   >
+     <div
+       (click)="alert('Foo')"
+       class="marker"
+     >
+	   Hello
+     </div>
+   </mgl-marker>
+</mgl-map>
+```
+### Inputs
+Init only:
+* **offset**: [`PointLike`](https://www.mapbox.com/mapbox-gl-js/api/#pointlike)
+
+Dynamic:
+* **lngLat**: [`LngLatLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatlike)
+* [ngx] **feature**: `GeoJSON.Feature<GeoJSON.Point>` Mutually exclusive with lngLat
+
+## mgl-popup [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api/#popup)
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+   <mgl-popup
+     [lngLat]="[-96, 37.8]"
+     [closeOnClick]="false"
+   >
+     <h1>Hello world !</h1>
+   </mgl-popup>
+   ...
+   <mgl-marker
+     #myMarker
+     ...
+   >
+     ...
+   </mgl-marker>
+   <mgl-popup
+     [marker]="myMarker"
+   >
+     Hello from marker !
+   </mgl-popup>
+</mgl-map>
+```
+### Inputs
+Init only:
+* **closeButton**: `boolean`
+* **closeOnClick**: `boolean`
+* **anchor**: `'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left'`
+* **offset**: [`number | `[`PointLike`](https://www.mapbox.com/mapbox-gl-js/api/#pointlike)`| { [anchor: string]: [number, number] };`
+
+Dynamic:
+* **lngLat**: [`LngLatLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatlike)
+* [ngx] **marker**: `MarkerComponent` The targeted marker (will use https://www.mapbox.com/mapbox-gl-js/api/#marker#setpopup)
