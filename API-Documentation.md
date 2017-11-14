@@ -64,6 +64,7 @@ Dynamic:
 * [ngx] **fitBoundsOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#fitbounds
 * [ngx] **flyToOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#flyto
 * [ngx] **centerWithPanTo**: `boolean` If set to true, then [panTo](https://www.mapbox.com/mapbox-gl-js/api/#map#panto) is used instead of the specified method in **movingMethod** (if only **center** is changed, see live-update-feature example)
+* [ngx] **cursorStyle**: `string` change the cursor of the map canvas (`canvas.style.cursor`).
 
 ### Outputs
 * **resize**: `void`
@@ -189,6 +190,12 @@ Dynamic:
 * [**cluster**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-cluster): `boolean`
 * [**clusterRadius**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-clusterRadius): `number`
 * [**clusterMaxZoom**](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-geojson-clusterMaxZoom): `number`
+
+## [ngx] mgl-feature (inside mgl-geojson-source only)
+Init only:
+* **id**: `number`
+* **geometry**: `GeoJSON.GeometryObject` _(Required)_
+* **properties**: `any`
 
 ## mgl-canvas-source [Mapbox GL style spec](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources-canvas)
 ### Inputs
@@ -379,3 +386,6 @@ Init only:
 Dynamic:
 * **lngLat**: [`LngLatLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatlike)
 * [ngx] **marker**: `MarkerComponent` The targeted marker (will use https://www.mapbox.com/mapbox-gl-js/api/#marker#setpopup)
+
+### Outputs
+* **close**: `void`
