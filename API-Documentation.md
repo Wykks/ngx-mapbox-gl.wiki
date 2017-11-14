@@ -103,7 +103,7 @@ Dynamic:
 * **boxZoomCancel**: [`MapBoxZoomEvent`](https://www.mapbox.com/mapbox-gl-js/api/#mapboxzoomevent)
 * **webGlContextLost**: `void`
 * **webGlContextRestored**: `void`
-* **load**
+* **load**: [`Map`](https://www.mapbox.com/mapbox-gl-js/api#map)
 * **render**: `void`
 * **error**
 * **data**
