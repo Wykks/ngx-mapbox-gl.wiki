@@ -5,22 +5,17 @@
 @Component({
   template: `
   <mgl-map
-    #map
     [style]="'mapbox://styles/mapbox/streets-v9'"
     [zoom]="9"
     [center]="[-74.50, 40]"
+    (load)="map = $event"
   ></mgl-map>
   `,
 ...
 })
-export class DisplayMapComponent implements AfterViewInit {
-  @ViewChild('map') map: MapComponent;
+export class DisplayMapComponent {
+  map: Map; // Mapbox GL Map object
 ...
-  ngAfterViewInit() {
-    this.map.load.first().subscribe(() => {
-      console.log(this.map.mapInstance); // Mapbox GL original Map object
-    });
-  }
 }
 ```
 ### Inputs
