@@ -130,7 +130,7 @@ Dynamic:
 Init only:
 * **id**: `string` _(Required)_
 * **source**: `string | `[`Source`](https://www.mapbox.com/mapbox-gl-js/style-spec/#sources)
-* **type**: `'symbol' | 'fill' | 'line' | 'circle' | 'fill-extrusion' | 'raster' | 'background' | 'heatmap'`
+* **type**: `'symbol' | 'fill' | 'line' | 'circle' | 'fill-extrusion' | 'raster' | 'background' | 'heatmap'` _(Required)_
 * **metadata**: `any`
 * **sourceLayer**: `string`
 
