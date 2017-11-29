@@ -337,6 +337,7 @@ Init only:
    </mgl-marker>
 </mgl-map>
 ```
+Note: Only use this if you **really** need to use HTML/Angular component to render your symbol. These markers are slow compared to  a `Layer` of symbol because they're not rendered using WebGL.
 ### Inputs
 Init only:
 * **offset**: [`PointLike`](https://www.mapbox.com/mapbox-gl-js/api/#pointlike)
