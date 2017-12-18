@@ -280,6 +280,10 @@ Dynamic:
 * **options**: `{ pixelRatio: number; sdf: boolean; }`
 * [ngx] **url**: `string` If set, will call [loadImage](https://www.mapbox.com/mapbox-gl-js/api#map#loadimage) and then add the image directly
 
+### Outputs
+* [ngx] **loaded**: `void` Only when using `url` input
+* [ngx] **error**: `{ status: number }` Only when using `url` input
+
 ## mgl-control
 ### Example
 ```html
