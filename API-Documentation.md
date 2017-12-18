@@ -257,6 +257,7 @@ Dynamic:
    <mgl-image
      id="image"
      url="https://..."
+     (loaded)="imageLoaded = true"
    >
    ...
    <mgl-image
@@ -278,10 +279,10 @@ Init only:
 Dynamic:
 * **data**: `HTMLImageElement | ImageData | { width: number, height: number, data: Uint8Array | Uint8ClampedArray }`
 * **options**: `{ pixelRatio: number; sdf: boolean; }`
-* [ngx] **url**: `string` If set, will call [loadImage](https://www.mapbox.com/mapbox-gl-js/api#map#loadimage) and then add the image directly
+* [ngx] **url**: `string` If set, will call [loadImage](https://www.mapbox.com/mapbox-gl-js/api#map#loadimage) and then add the image directly. Don't forget to listen to `loaded`.
 
 ### Outputs
-* [ngx] **loaded**: `void` Only when using `url` input
+* [ngx] **loaded**: `void` Only when using `url` input. You should use this to delay the display of a layer.
 * [ngx] **error**: `{ status: number }` Only when using `url` input
 
 ## mgl-control
