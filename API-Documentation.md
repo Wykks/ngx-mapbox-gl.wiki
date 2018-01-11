@@ -119,7 +119,7 @@ Dynamic:
   <mgl-layer
     id="state-borders"
     type="line"
-    source="states"
+    [source]="states"
     [paint]="{
       'line-color': '#627BC1',
       'line-width': 2
