@@ -1,4 +1,5 @@
 
+
 ## mgl-map [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api#map)
 ### Example
 ```typescript
@@ -392,3 +393,40 @@ Dynamic:
 
 ### Outputs
 * **close**: `void`
+
+## [ngx] mgl-marker-cluster [Supercluster API](https://github.com/mapbox/supercluster#options)
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+    <mgl-marker-cluster
+      [data]="somedata"
+      [maxZoom]="14"
+      [radius]="50"
+    >
+      <ng-template mglPoint let-feature>
+        Marker!
+      </ng-template>
+      <ng-template mglClusterPoint let-feature>
+        Cluster!
+      </ng-template>
+    </mgl-marker-cluster>
+</mgl-map>
+```
+Note: Only use this if you **really** need to use HTML/Angular component to render your symbols. This is **slower** than the native cluster system.
+### Inputs
+Init only:
+* **radius**: `number`
+* **maxZoom**: `number`
+* **minZoom**: `number`
+* **extent**: `number`
+* **nodeSize**: `number`
+* **log**: `boolean`
+* **reduce**: `(accumulated: any, props: any) => void`
+* **initial**: `() => any`
+* **map**: `(props: any) => any`
+
+Dynamic:
+* **data**: `GeoJSON.FeatureCollection<GeoJSON.Point>`
