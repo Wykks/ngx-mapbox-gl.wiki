@@ -379,7 +379,6 @@ Dynamic:
    </mgl-popup>
 </mgl-map>
 ```
-Note: You should remove `mgl-popup` when the popup is closed. Do this by listening to `close` and add a `*ngIf` on `mgl-popup`.  (see popup-on-click example).
 ### Inputs
 Init only:
 * **closeButton**: `boolean`
