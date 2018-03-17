@@ -16,7 +16,7 @@
 ...
 })
 export class DisplayMapComponent {
-  map: Map; // Mapbox GL Map object
+  map: Map; // Mapbox GL Map object (Mapbox is ran outside angular zone, keep that in mind when binding events from this object)
 ...
 }
 ```
