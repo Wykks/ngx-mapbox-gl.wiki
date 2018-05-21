@@ -324,7 +324,7 @@ Init only:
  * [**mglNavigation**](https://www.mapbox.com/mapbox-gl-js/api/#navigationcontrol)
  * [**mglScale**](https://www.mapbox.com/mapbox-gl-js/api/#scalecontrol)
 	 * **maxWidth**: `number`
-	 * **unit**: `'imperial' | 'metric' | 'nautical'`
+	 * **unit**: `'imperial' | 'metric' | 'nautical'` (dynamic input)
 
 ## mgl-marker [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api/#marker)
 ### Example
@@ -394,6 +394,7 @@ Dynamic:
 
 ### Outputs
 * **close**: `void`
+* **open**: `void`
 
 ## [ngx] mgl-marker-cluster [Supercluster API](https://github.com/mapbox/supercluster#options)
 ### Example
