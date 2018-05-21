@@ -419,6 +419,7 @@ Dynamic:
 </mgl-map>
 ```
 More advanced example: https://wykks.github.io/ngx-mapbox-gl/demo/ngx-marker-cluster
+
 Note: Only use this if you **really** need to use HTML/Angular component to render your symbols. This is **slower** than the native cluster system.
 ### Inputs
 Init only:
