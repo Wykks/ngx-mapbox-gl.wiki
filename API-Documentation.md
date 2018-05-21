@@ -433,3 +433,6 @@ Init only:
 
 Dynamic:
 * **data**: `GeoJSON.FeatureCollection<GeoJSON.Point>`
+
+### Outputs
+* **load**: `Supercluster` The instance of supercluster
