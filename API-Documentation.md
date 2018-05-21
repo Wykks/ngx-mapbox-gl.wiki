@@ -349,6 +349,7 @@ Note: Only use this if you **really** need to use HTML/Angular component to rend
 ### Inputs
 Init only:
 * **offset**: [`PointLike`](https://www.mapbox.com/mapbox-gl-js/api/#pointlike)
+* **anchor**: `'center' | 'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'`
 
 Dynamic:
 * **lngLat**: [`LngLatLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatlike)
