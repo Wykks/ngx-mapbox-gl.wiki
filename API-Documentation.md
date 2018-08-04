@@ -356,6 +356,11 @@ Dynamic:
 * **draggable**: `boolean`
 * [ngx] **feature**: `GeoJSON.Feature<GeoJSON.Point>` Mutually exclusive with lngLat
 
+### Outputs
+* **dragStart**: [`Marker`](https://www.mapbox.com/mapbox-gl-js/api/#marker)
+* **drag**: [`Marker`](https://www.mapbox.com/mapbox-gl-js/api/#marker)
+* **dragEnd**: [`Marker`](https://www.mapbox.com/mapbox-gl-js/api/#marker)
+
 ## mgl-popup [Mapbox GL API](https://www.mapbox.com/mapbox-gl-js/api/#popup)
 ### Example
 ```html
