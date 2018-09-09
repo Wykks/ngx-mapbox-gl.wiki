@@ -322,6 +322,8 @@ Init only:
 	 * **trackUserLocation**: `boolean`
 	 * **showUserLocation**: `boolean`
  * [**mglNavigation**](https://www.mapbox.com/mapbox-gl-js/api/#navigationcontrol)
+	 * **showCompass**: `boolean`
+	 * **showZoom**: `boolean`
  * [**mglScale**](https://www.mapbox.com/mapbox-gl-js/api/#scalecontrol)
 	 * **maxWidth**: `number`
 	 * **unit**: `'imperial' | 'metric' | 'nautical'` (dynamic input)
