@@ -58,6 +58,7 @@ Dynamic:
 * **pitch**: `[number]` The initial pitch (tilt) of the map, measured in degrees away from the plane of the screen (0-60). If  pitch is not specified in the constructor options, Mapbox GL JS will look for it in the map's style object. If it is not specified in the style, either, it will default to 0. [ngx] It's an array in order to be able to force changes (by changing the array ref) because this input can be desync after user manipulation on map.
 * [ngx] **fitBounds**: [`LngLatBoundsLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatboundslike) If set, the map will center on the given coordinates
 * [ngx] **fitBoundsOptions** https://www.mapbox.com/mapbox-gl-js/api/#map#fitbounds
+* [ngx] **fitScreenCoordinates**: [MapboxGl.PointLike, MapboxGl.PointLike] https://www.mapbox.com/mapbox-gl-js/api/#map#fitscreencoordinates (use movingOptions as options)
 * [ngx] **movingMethod**: `'jumpTo' | 'easeTo' | 'flyTo'` _(Default: `'flyTo'`)_ Define the method used when changing the center or zoom position.
 * [ngx] **movingOptions** Options passed to the moving method (https://www.mapbox.com/mapbox-gl-js/api/#map#flyto https://www.mapbox.com/mapbox-gl-js/api/#map#easeto https://www.mapbox.com/mapbox-gl-js/api/#map#jumpto)
 * [ngx] **panToOptions** Options passed to panTo (https://www.mapbox.com/mapbox-gl-js/api/#map#panto)
