@@ -409,6 +409,7 @@ Dynamic:
 * **open**: `void`
 
 ## [ngx] mgl-marker-cluster [Supercluster API](https://github.com/mapbox/supercluster#options)
+DEPRECATED, use mgl-markers-for-clusters instead (doc WIP; check examples)
 ### Example
 ```html
 ...
