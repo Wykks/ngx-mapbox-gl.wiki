@@ -359,6 +359,7 @@ Dynamic:
 * **lngLat**: [`LngLatLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatlike)
 * **draggable**: `boolean`
 * [ngx] **feature**: `GeoJSON.Feature<GeoJSON.Point>` Mutually exclusive with lngLat
+* [ngx] **className** `string` Class name to aply to the container
 
 ### Outputs
 * **dragStart**: [`Marker`](https://www.mapbox.com/mapbox-gl-js/api/#marker)
