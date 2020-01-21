@@ -451,3 +451,30 @@ Dynamic:
 
 ### Outputs
 * **load**: `Supercluster` The instance of supercluster
+
+## [ngx] mgl-markers-for-clusters
+Requires a geojson source that is clustered - see above. This replaced mgl-marker-cluster that was used in version 3.x.
+### Example
+```html
+...
+<mgl-map
+  ...
+>
+    <mgl-markers-for-cluster
+     [source]="myGeoJsonclusteredSource"
+    >
+      <ng-template mglPoint let-feature>
+        Marker!
+      </ng-template>
+      <ng-template mglClusterPoint let-feature>
+        ClusterId: {{feature.properties?.cluster_id}}, Points: {{feature.properties?.point_count}}
+      </ng-template>
+    </mgl-markers-for-cluster>
+</mgl-map>
+```
+
+Note: Only use this if you **really** need to use HTML/Angular component to render your symbols. This is **slower** than the native cluster system that can be used using a clustered source and styling layers.
+
+### Inputs
+Init only:
+* **source**: `string | Source`
