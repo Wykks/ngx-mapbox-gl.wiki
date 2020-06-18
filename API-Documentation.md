@@ -355,12 +355,15 @@ Note: Only use this if you **really** need to use HTML/Angular component to rend
 Init only:
 * **offset**: [`PointLike`](https://www.mapbox.com/mapbox-gl-js/api/#pointlike)
 * **anchor**: `'center' | 'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'`
+* **pitchAlignment**: `map` | `viewport` | `auto`
+* **rotationAlignment**: `map` | `viewport` | `auto`
 
 Dynamic:
 * **lngLat**: [`LngLatLike`](https://www.mapbox.com/mapbox-gl-js/api/#lnglatlike)
 * **draggable**: `boolean`
 * [ngx] **feature**: `GeoJSON.Feature<GeoJSON.Point>` Mutually exclusive with lngLat
 * [ngx] **className** `string` Class name to aply to the container
+* [ngx] **popupShown**: `boolean` Shows if the marker's popup is visible at the moment
 
 ### Outputs
 * **dragStart**: [`Marker`](https://www.mapbox.com/mapbox-gl-js/api/#marker)
