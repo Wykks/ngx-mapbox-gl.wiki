@@ -401,6 +401,8 @@ Dynamic:
 Init only:
 * **closeButton**: `boolean`
 * **closeOnClick**: `boolean`
+* **closeOnMove**: `boolean`
+* **focusAfterOpen**: `boolean`
 * **anchor**: `'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left'`
 * **offset**: [`number | `[`PointLike`](https://www.mapbox.com/mapbox-gl-js/api/#pointlike)`| { [anchor: string]: [number, number] };`
 
